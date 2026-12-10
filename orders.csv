@@ -1,0 +1,5 @@
+order_id,customer_id,status
+ORD-101,C001,Shipped
+ORD-102,C001,Processing
+ORD-103,C002,Delivered
+ORD-104,C001,
